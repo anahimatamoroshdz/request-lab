@@ -1,0 +1,2 @@
+iva 16%, si 75584 es el subtotal antes del iva
+75584*0.16%= 12093.44

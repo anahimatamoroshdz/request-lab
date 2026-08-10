@@ -1,0 +1,5 @@
+solucion del ejercicio 1
+obtener el 10% de 1300
+Para obtener el porcentaje podemos multi
+plicar la canridad por .10
+diez porciento de 1300 es igual a 1300*.10 es igual a 130

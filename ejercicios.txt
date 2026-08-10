@@ -1,0 +1,4 @@
+Ejercicios de prueba
+1. calcular el 10% de 1300 pesos
+
+2. calcular el iva de una compra de 75584 iva al 16%
